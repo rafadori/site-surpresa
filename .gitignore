@@ -25,3 +25,6 @@ dist-ssr
 
 # Trae IDE local workspace
 .trae/
+
+# Vercel local metadata
+.vercel/
